@@ -1,0 +1,326 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PetRiad · Adopter un chien ou un chat au Maroc</title>
+<meta name="author" content="Marwan JABOTE">
+<meta name="description" content="PetRiad : adopter un chien ou un chat, soutenir un refuge, trouver un vétérinaire près de chez vous. Bientôt disponible sur Google Play et l'App Store.">
+<link rel="icon" href="img/favicon.png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#E0457B;--pinkd:#9B2552;--pinks:#F29BB8;--pinkl:#FCE8EF;--ink:#2E3138;--grey:#6B717B;--line:#F2D3DE;color-scheme:light}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.6 Nunito,"Segoe UI",system-ui,sans-serif;color:var(--ink);background:#fff;overflow-x:clip}
+h1,h2,h3,.brand{font-family:Fredoka,"Segoe UI",system-ui,sans-serif;font-weight:600;line-height:1.08;margin:0}
+a{color:inherit}.i{width:1.2em;height:1.2em;flex:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:20;background:var(--pinkl) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='170' height='90' viewBox='0 0 170 90'><g fill='%23E0457B' fill-opacity='.12'><g transform='translate(18 14) rotate(-20)'><ellipse cx='10' cy='16' rx='7' ry='6'/><circle cx='2' cy='6' r='3'/><circle cx='8' cy='1' r='3'/><circle cx='14' cy='1' r='3'/><circle cx='19' cy='6' r='3'/></g><g transform='translate(110 48) rotate(18) scale(.8)'><ellipse cx='10' cy='16' rx='7' ry='6'/><circle cx='2' cy='6' r='3'/><circle cx='8' cy='1' r='3'/><circle cx='14' cy='1' r='3'/><circle cx='19' cy='6' r='3'/></g></g></svg>") repeat;border-bottom:1px solid var(--pinks)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-size:28px;color:var(--pink);text-decoration:none}.brand img{width:46px;height:46px;transition:transform .4s}.brand:hover img{transform:rotate(-12deg) scale(1.08)}
+.brand span span{color:var(--ink)}
+.links{display:flex;align-items:center;gap:26px;font-weight:700;font-size:15px}.links a{text-decoration:none;position:relative}
+.links a:not(.dl):after{content:"";position:absolute;left:0;right:100%;bottom:-4px;height:3px;border-radius:3px;background:var(--pink);transition:right .25s}.links a:hover:after{right:0}
+.dl{background:var(--pink);color:#fff;padding:10px 18px;border-radius:999px;box-shadow:0 6px 0 var(--pinkd);transition:transform .15s,box-shadow .15s}.dl:hover{transform:translateY(2px);box-shadow:0 4px 0 var(--pinkd)}
+.hero{position:relative;background:var(--pink);color:#fff;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='170' height='90' viewBox='0 0 170 90'><g fill='%23FFFFFF' fill-opacity='.10'><g transform='translate(18 14) rotate(-20)'><ellipse cx='10' cy='16' rx='7' ry='6'/><circle cx='2' cy='6' r='3'/><circle cx='8' cy='1' r='3'/><circle cx='14' cy='1' r='3'/><circle cx='19' cy='6' r='3'/></g><g transform='translate(110 48) rotate(18) scale(.8)'><ellipse cx='10' cy='16' rx='7' ry='6'/><circle cx='2' cy='6' r='3'/><circle cx='8' cy='1' r='3'/><circle cx='14' cy='1' r='3'/><circle cx='19' cy='6' r='3'/></g></g></svg>") repeat;animation:drift 40s linear infinite}
+.blob{position:absolute;border-radius:50%;background:#E66390}.b1{width:620px;height:620px;right:-160px;top:-220px}.b2{width:260px;height:260px;left:-90px;bottom:-60px;background:#D73A70}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:24px;align-items:center;min-height:640px;padding-top:40px;padding-bottom:90px}
+.chip{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:7px 14px;border-radius:999px;font-weight:700;font-size:14px;margin-bottom:22px}
+.chip i{width:8px;height:8px;border-radius:50%;background:#7CF2B0;box-shadow:0 0 0 4px rgba(124,242,176,.3);animation:pulse 2s infinite}
+h1{font-size:clamp(40px,5.4vw,66px);letter-spacing:-.01em}
+.hero p.sub{font-size:20px;margin:22px 0 32px;max-width:520px;opacity:.95}
+.stores{display:flex;flex-wrap:wrap;gap:12px}
+.store{display:inline-flex;align-items:center;gap:12px;background:#17181C;color:#fff;text-decoration:none;padding:11px 22px 11px 18px;border-radius:14px;transition:transform .2s}
+.store:hover{transform:translateY(-3px) rotate(-1deg)}.store .i{width:28px;height:28px}.store small{display:block;font-size:11px;opacity:.75;line-height:1.2}.store b{font-size:18px;line-height:1.2}
+.stage{position:relative;height:600px}
+.ph{position:absolute;width:280px;border-radius:34px;filter:drop-shadow(0 30px 40px rgba(80,10,40,.35))}
+.ph1{left:4%;top:60px;transform:rotate(-9deg);animation:float1 7s ease-in-out infinite}
+.ph2{right:4%;top:0;transform:rotate(6deg);animation:float2 6s ease-in-out infinite}
+.stk{position:absolute;z-index:3;background:#fff;color:var(--ink);border-radius:18px;padding:10px 14px;display:flex;align-items:center;gap:10px;font-weight:700;font-size:14px;box-shadow:0 14px 30px -10px rgba(60,10,30,.45)}
+.stk .ico{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;color:#fff;background:var(--pink)}
+.stk small{display:block;font-weight:600;color:var(--grey);font-size:12px}
+.s1{left:-2%;top:120px;animation:bob 4s ease-in-out infinite}.s2{right:-3%;top:360px;animation:bob 5s ease-in-out .6s infinite}.s2 .ico{background:#1D9E75}
+.s3{left:24%;bottom:20px;animation:bob 4.5s ease-in-out 1.2s infinite}
+.heartpop{position:absolute;z-index:4;right:30%;top:70px;width:64px;height:64px;border-radius:50%;background:#fff;color:var(--pink);display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(60,10,30,.5);animation:beat 1.6s ease-in-out infinite}.heartpop .i{width:32px;height:32px}
+.wave{position:absolute;left:0;right:0;bottom:-1px;line-height:0}.wave svg{width:100%;height:80px}
+.marq{background:var(--ink);color:#fff;overflow:hidden;padding:18px 0;transform:rotate(-1.5deg);margin:-14px -20px 0;position:relative;z-index:2}
+.track{display:flex;gap:28px;width:max-content;animation:marq 40s linear infinite;font-family:Fredoka,sans-serif;font-size:24px;font-weight:500;align-items:center}
+.track b{color:var(--pink);width:22px;height:22px;display:block}.track b svg{width:22px;height:22px}
+section.sec{padding:110px 0}
+.kick{display:inline-block;background:var(--pinkl);color:var(--pinkd);font-weight:800;font-size:14px;padding:6px 14px;border-radius:999px;margin-bottom:16px}
+h2{font-size:clamp(34px,4.2vw,52px);margin-bottom:16px}.lead{color:var(--grey);font-size:19px;max-width:600px;margin:0}
+.demo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.deck{position:relative;width:min(340px,100%);height:450px;margin:0 auto;touch-action:pan-y}
+.cardp{position:absolute;inset:0;border-radius:28px;overflow:hidden;background:#fff;box-shadow:0 24px 50px -24px rgba(155,37,82,.55);border:1px solid var(--line);user-select:none;cursor:grab;transition:transform .45s cubic-bezier(.2,.8,.2,1),opacity .45s}
+.cardp img{width:100%;height:340px;object-fit:cover;display:block;pointer-events:none}
+.cardp .meta{padding:14px 18px}.cardp h3{font-size:24px}.cardp .meta div{color:var(--grey);font-size:14px;display:flex;align-items:center;gap:6px;margin-top:2px}
+.tag{display:inline-block;background:var(--pinkl);color:var(--pinkd);font-weight:700;font-size:12px;padding:3px 10px;border-radius:999px;margin:8px 6px 0 0}
+.stamp{position:absolute;top:26px;padding:6px 14px;border:4px solid;border-radius:12px;font-family:Fredoka,sans-serif;font-size:26px;font-weight:600;opacity:0;background:rgba(255,255,255,.85)}
+.stamp.yes{left:20px;color:var(--pink);transform:rotate(-14deg)}.stamp.no{right:20px;color:var(--ink);transform:rotate(14deg)}
+.ctrl{display:flex;justify-content:center;gap:18px;margin-top:26px}
+.ctrl button{width:66px;height:66px;border-radius:50%;border:0;background:#fff;box-shadow:0 10px 24px -10px rgba(60,10,30,.45);display:grid;place-items:center;cursor:pointer;transition:transform .15s}
+.ctrl button:hover{transform:scale(1.1)}.ctrl button:active{transform:scale(.94)}.ctrl button:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.ctrl .i{width:30px;height:30px}#yes{color:var(--pink)}#no{color:var(--ink)}
+.favs{display:flex;align-items:center;gap:12px;margin-top:28px;font-weight:800}
+.favs .count{font-family:Fredoka,sans-serif;font-size:44px;color:var(--pink);line-height:1}
+.favs .dots{display:flex;gap:6px}.favs .dots img{width:40px;height:40px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 0 0 2px var(--pinks);animation:pop .35s}
+.note{font-size:13px;color:var(--grey);margin-top:14px}
+.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:260px;gap:20px;margin-top:48px}
+.t{position:relative;border-radius:30px;overflow:hidden;padding:28px;transition:transform .3s}.t:hover{transform:translateY(-6px) rotate(-.4deg)}
+.t h3{font-size:28px;margin-bottom:8px;position:relative;z-index:2}.t p{margin:0;position:relative;z-index:2;max-width:300px}
+.t .shot{position:absolute;width:230px;border-radius:26px;box-shadow:0 20px 40px -16px rgba(0,0,0,.45);transition:transform .5s}
+.t:hover .shot{transform:translateY(-14px) rotate(-2deg)}
+.ta{grid-column:span 3;grid-row:span 2;background:var(--pink);color:#fff}.ta .shot{right:30px;bottom:-150px;width:270px}
+.tb{grid-column:span 3;background:var(--ink);color:#fff}.tb .shot{right:26px;top:110px}
+.tc{grid-column:span 2;background:var(--pinkl);color:var(--ink)}.tc p{color:var(--grey)}
+.tc .big{font-family:Fredoka,sans-serif;font-size:76px;color:var(--pink);line-height:1;margin-bottom:8px;display:flex;align-items:center;gap:6px}.tc .big .i{width:64px;height:64px}
+.td{grid-column:span 1;background:#FFE7A8;color:#5A3D00;display:flex;flex-direction:column;justify-content:flex-end}.td .i{width:44px;height:44px;margin-bottom:auto}
+.td h3{font-size:22px}
+.te{grid-column:span 3;grid-row:span 2;background:#fff;border:2px solid var(--line)}.te p{color:var(--grey)}.te .shot{left:50%;transform:translateX(-50%);bottom:-170px;width:280px}.te:hover .shot{transform:translateX(-50%) translateY(-16px)}
+.tf{grid-column:span 3;grid-row:span 2;background:var(--pinks);color:var(--pinkd)}.tf .shot{right:28px;bottom:-140px;width:260px;transform:rotate(5deg)}
+.steps-wrap{background:var(--pinkl) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='170' height='90' viewBox='0 0 170 90'><g fill='%23E0457B' fill-opacity='.12'><g transform='translate(18 14) rotate(-20)'><ellipse cx='10' cy='16' rx='7' ry='6'/><circle cx='2' cy='6' r='3'/><circle cx='8' cy='1' r='3'/><circle cx='14' cy='1' r='3'/><circle cx='19' cy='6' r='3'/></g><g transform='translate(110 48) rotate(18) scale(.8)'><ellipse cx='10' cy='16' rx='7' ry='6'/><circle cx='2' cy='6' r='3'/><circle cx='8' cy='1' r='3'/><circle cx='14' cy='1' r='3'/><circle cx='19' cy='6' r='3'/></g></g></svg>") repeat}
+.steps{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;margin-top:56px}
+.path{position:absolute;left:12%;right:12%;top:20px;height:80px;width:76%;overflow:visible}
+.step{position:relative;text-align:center;background:#fff;border-radius:28px;padding:36px 24px 28px;border:2px solid var(--line)}
+.step .n{width:84px;height:84px;margin:-78px auto 18px;border-radius:26px;background:var(--pink);color:#fff;display:grid;place-items:center;transform:rotate(-8deg);box-shadow:0 8px 0 var(--pinkd)}
+.step:nth-child(3) .n{transform:rotate(7deg)}.step .n .i{width:38px;height:38px}.step h3{font-size:26px;margin-bottom:6px}.step p{color:var(--grey);margin:0}
+.cta{position:relative;overflow:hidden;background:var(--ink);color:#fff;border-radius:44px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px;align-items:center;padding:64px 64px 0;margin:110px auto}
+.cta .ring{position:absolute;border-radius:50%}.r1{width:420px;height:420px;background:var(--pink);right:-120px;top:-160px}.r2{width:220px;height:220px;border:30px solid var(--pinks);opacity:.25;left:-80px;bottom:-110px}
+.cta>div{position:relative;padding-bottom:64px}.cta p{color:#C9CCD2;font-size:19px;margin:16px 0 30px}
+.pill{display:inline-flex;align-items:center;gap:10px;background:#fff;color:var(--pink);font-weight:800;padding:16px 28px;border-radius:999px;text-decoration:none;box-shadow:0 7px 0 var(--pinks);transition:transform .15s,box-shadow .15s}.pill:hover{transform:translateY(3px);box-shadow:0 4px 0 var(--pinks)}
+.cta img{position:relative;width:300px;justify-self:center;align-self:end;border-radius:30px 30px 0 0;transform:rotate(-4deg) translateY(30px);box-shadow:0 -10px 40px rgba(0,0,0,.35)}
+.list{list-style:none;padding:0;margin:0 0 30px;display:grid;gap:10px}.list li{display:flex;gap:10px;align-items:center}.list .i{color:var(--pinks)}
+footer{position:relative;background:#17181C;color:#B9BDC6;padding:80px 0 0;overflow:hidden}
+.fgrid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.3fr;gap:40px;position:relative;z-index:2}
+footer .brand{margin-bottom:14px}footer .brand span span{color:#fff}
+footer h4{color:#fff;font-family:Fredoka,sans-serif;font-weight:500;font-size:18px;margin:6px 0 16px}
+footer a{display:block;text-decoration:none;margin-bottom:10px;transition:color .2s,transform .2s}footer a:hover{color:var(--pinks);transform:translateX(4px)}
+.mail{display:flex !important;align-items:center;gap:8px}.mail .i{color:var(--pink)}
+.giant{font-family:Fredoka,sans-serif;font-weight:700;font-size:clamp(90px,21vw,300px);line-height:.8;text-align:center;color:transparent;-webkit-text-stroke:2px #2D2F36;margin-top:50px;letter-spacing:-.02em;user-select:none}
+.fbot{position:relative;z-index:2;border-top:1px solid #2D2F36;padding:20px 0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:14px;color:#8A8F98}
+.js .rv{opacity:0;transform:translateY(40px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}.js .rv.in{opacity:1;transform:none}
+@keyframes float1{50%{transform:rotate(-7deg) translateY(-16px)}}@keyframes float2{50%{transform:rotate(4deg) translateY(-22px)}}
+@keyframes bob{50%{transform:translateY(-10px)}}@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.18)}30%{transform:scale(1)}45%{transform:scale(1.12)}}
+@keyframes drift{to{background-position:340px 180px}}@keyframes marq{to{transform:translateX(-50%)}}@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(124,242,176,0)}}@keyframes pop{from{transform:scale(0)}}
+@media(max-width:980px){.hero .wrap,.demo,.cta{grid-template-columns:minmax(0,1fr)}.stage{height:560px}.bento{grid-template-columns:repeat(2,minmax(0,1fr))}.ta,.tb,.te,.tf{grid-column:span 2}.tc,.td{grid-column:span 1}.fgrid{grid-template-columns:1fr 1fr}.cta{padding:48px 28px 0}.links a:not(.dl){display:none}}
+@media(max-width:620px){.brand{font-size:22px}.brand img{width:36px;height:36px}.dl{padding:8px 12px;font-size:13px}.steps{grid-template-columns:minmax(0,1fr);gap:70px}.path{display:none}.ph{width:210px}.stage{height:470px}.s2{right:0}.tc,.td{grid-column:span 2}.bento{grid-auto-rows:240px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none !important;transition:none !important}.js .rv{opacity:1;transform:none}}
+
+.ta p,.tb p{max-width:46%}.ta .shot{width:240px;right:24px}
+.store.soonb{cursor:default}.store.soonb:hover{transform:none}
+.lbl{display:inline-block;margin-top:16px;font-size:13px;font-weight:800;padding:5px 12px;border-radius:999px;background:#fff;color:var(--pink);position:relative;z-index:2}
+.lbl.later{background:rgba(255,255,255,.55);color:var(--pinkd)}
+.t .sub2{font-weight:800;opacity:.85;margin:-4px 0 8px;position:relative;z-index:2}
+.tc .vets{position:relative;z-index:2;margin-top:14px;display:grid;gap:8px}
+.vrow{background:#fff;border-radius:14px;padding:9px 12px;display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:700;box-shadow:0 6px 14px -10px rgba(155,37,82,.6)}
+.vrow small{display:block;color:var(--grey);font-weight:600;font-size:12px}
+.ok{font-size:11px;font-weight:800;background:#E3F4EA;color:#128C4A;padding:3px 9px;border-radius:999px}
+.td .lbl{background:#fff;color:#5A3D00;align-self:flex-start}
+.tabs{display:inline-flex;gap:6px;background:#fff;padding:7px;border-radius:999px;margin:36px 0 50px;border:2px solid var(--line)}
+.tabs button{font:inherit;font-weight:800;font-size:16px;border:0;background:transparent;color:var(--ink);padding:12px 24px;border-radius:999px;cursor:pointer;transition:background .2s,color .2s}
+.tabs button[aria-selected=true]{background:var(--pink);color:#fff;box-shadow:0 5px 0 var(--pinkd)}
+.panel{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px;align-items:center;text-align:left;max-width:1040px;margin:0 auto;animation:pop2 .45s cubic-bezier(.2,.8,.2,1)}
+.panel[hidden]{display:none}.panel h3{font-size:36px;margin-bottom:20px}
+.panel ul{list-style:none;padding:0;margin:0 0 30px;display:grid;gap:12px}
+.panel li{display:flex;gap:12px;align-items:flex-start;font-size:18px}.panel li .i{color:#fff;background:var(--pink);border-radius:8px;padding:3px;width:24px;height:24px;margin-top:3px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--pink);color:#fff;font-weight:800;padding:16px 28px;border-radius:999px;text-decoration:none;box-shadow:0 7px 0 var(--pinkd);transition:transform .15s,box-shadow .15s}.btn:hover{transform:translateY(3px);box-shadow:0 4px 0 var(--pinkd)}
+.pstage{position:relative;display:flex;justify-content:center;padding:30px 0}
+.pstage:before{content:"";position:absolute;width:360px;height:360px;border-radius:50%;background:var(--pinks);top:50%;left:50%;transform:translate(-50%,-50%)}
+.pstage:after{content:"";position:absolute;width:120px;height:120px;border-radius:50%;background:#FFE7A8;right:6%;top:4%}
+.pstage img,.pstage .fake{position:relative;z-index:1;width:260px;border-radius:30px;transform:rotate(4deg);filter:drop-shadow(0 26px 34px rgba(80,10,40,.35));animation:float2 6s ease-in-out infinite}
+.fake{background:#F4F4F6;border:8px solid var(--ink);padding:18px 12px 0;font-size:12px;overflow:hidden}
+.fake .tt{font-family:Fredoka,sans-serif;font-weight:600;font-size:20px;margin:4px 4px 12px}
+.fake .vet{background:#fff;border-radius:14px;padding:12px;margin-bottom:10px}
+.fake .vet b{display:flex;justify-content:space-between;align-items:center;font-size:13px}
+.fake .vet small{color:var(--grey);display:block;margin:2px 0 8px}
+.fake .r{display:flex;gap:6px}.fake .r span{flex:1;text-align:center;border-radius:8px;padding:6px;font-weight:700;font-size:11px}
+.fake .tabbar{display:flex;justify-content:space-between;background:#fff;margin:6px -12px 0;padding:10px 10px 12px;font-size:9.5px;color:#8A8F98}.fake .tabbar .on{color:var(--pink);font-weight:800}
+.help{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;margin-top:110px;text-align:center}
+.help .step.dim .n{background:var(--pinks);box-shadow:0 8px 0 #D97A9C}
+.help .lbl{background:var(--pink);color:#fff}.help .lbl.later{background:var(--pinkl);color:var(--pinkd)}
+.cta2{position:relative;overflow:hidden;background:var(--ink);color:#fff;border-radius:44px;padding:64px}
+.cta2>*{position:relative;z-index:1}.cta2 .ring{z-index:0}
+.cta2 h2{max-width:720px}.cta2>p{color:#C9CCD2;font-size:19px;margin:12px 0 36px;max-width:640px}
+.cta2 .kick{background:rgba(242,155,184,.18);color:var(--pinks)}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 300px;gap:22px;align-items:stretch}
+.pbox{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:26px;padding:30px;transition:transform .25s,background .25s}
+.pbox:hover{transform:translateY(-6px) rotate(-.5deg);background:rgba(255,255,255,.1)}
+.pbox .ico2{width:54px;height:54px;border-radius:16px;background:var(--pink);display:grid;place-items:center;transform:rotate(-8deg);margin-bottom:18px}.pbox .ico2 .i{width:28px;height:28px}
+.pbox h3{font-size:26px;margin-bottom:6px}.pbox p{margin:0 0 22px;color:#C9CCD2}.pbox small{display:block;margin-top:14px;color:#8A8F98}
+.duo img{width:100%;border-radius:26px;transform:rotate(3deg);box-shadow:0 20px 40px -16px rgba(0,0,0,.6);align-self:center}
+.shop{margin-top:24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;border:2px dashed rgba(242,155,184,.5);border-radius:22px;padding:20px 26px}
+.shop b{font-family:Fredoka,sans-serif;font-weight:500;font-size:22px}.shop span{color:var(--pinks);font-weight:800;margin-left:12px}.shop a{color:#fff;font-weight:800;text-decoration:none;display:inline-flex;gap:8px;align-items:center}
+.faq{max-width:800px;margin:48px auto 0;text-align:left}
+details{background:#fff;border:2px solid var(--line);border-radius:22px;margin-bottom:14px;padding:0 26px;transition:border-color .2s,box-shadow .2s}
+details[open]{border-color:var(--pink);box-shadow:0 10px 0 var(--pinkl)}
+summary{cursor:pointer;list-style:none;font-weight:800;font-size:18px;padding:22px 44px 22px 0;position:relative}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:0;top:50%;width:34px;height:34px;margin-top:-17px;border-radius:12px;background:var(--pinkl);color:var(--pink);display:grid;place-items:center;font-size:24px;font-weight:700;transition:transform .3s,background .3s}
+details[open] summary:after{transform:rotate(45deg);background:var(--pink);color:#fff}
+details p{margin:0 0 22px;color:var(--grey)}details a{color:var(--pink);font-weight:700}
+.final{position:relative;overflow:hidden;background:var(--pink);color:#fff;text-align:center;padding:120px 0}
+.final:before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='170' height='90' viewBox='0 0 170 90'><g fill='%23FFFFFF' fill-opacity='.10'><g transform='translate(18 14) rotate(-20)'><ellipse cx='10' cy='16' rx='7' ry='6'/><circle cx='2' cy='6' r='3'/><circle cx='8' cy='1' r='3'/><circle cx='14' cy='1' r='3'/><circle cx='19' cy='6' r='3'/></g><g transform='translate(110 48) rotate(18) scale(.8)'><ellipse cx='10' cy='16' rx='7' ry='6'/><circle cx='2' cy='6' r='3'/><circle cx='8' cy='1' r='3'/><circle cx='14' cy='1' r='3'/><circle cx='19' cy='6' r='3'/></g></g></svg>") repeat;animation:drift 40s linear infinite}
+.final .blob{background:#E66390}.final .b1{left:-200px;right:auto;top:auto;bottom:-300px}.final .b2{right:-60px;left:auto;top:-80px;bottom:auto;background:#D73A70}
+.final .wrap{position:relative}.final .lead{color:#fff;opacity:.95;margin:0 auto 34px}
+.final .bell{width:84px;height:84px;margin:0 auto 22px;border-radius:26px;background:#fff;color:var(--pink);display:grid;place-items:center;transform:rotate(-8deg);animation:ring 2.4s ease-in-out infinite}.final .bell .i{width:42px;height:42px}
+.final .pill{font-size:18px}
+footer .mini{display:inline-flex;align-items:center;gap:8px;border:1px solid #3B3F47;border-radius:12px;padding:9px 14px;margin:6px 8px 0 0;color:#fff;font-size:14px}
+@keyframes pop2{from{opacity:0;transform:translateY(16px)}}
+@keyframes ring{0%,60%,100%{transform:rotate(-8deg)}70%{transform:rotate(8deg)}80%{transform:rotate(-14deg)}90%{transform:rotate(4deg)}}
+@media(max-width:980px){.panel{grid-template-columns:minmax(0,1fr)}.pstage{order:-1}.duo{grid-template-columns:minmax(0,1fr)}.duo img{display:none}.cta2{padding:48px 26px}.help{grid-template-columns:minmax(0,1fr);gap:80px}}
+@media(max-width:620px){.tabs button{padding:10px 14px;font-size:14px}.panel h3{font-size:28px}}
+</style></head><body>
+<script>document.documentElement.classList.add('js')</script>
+<nav aria-label="Navigation principale"><div class="wrap"><a class="brand" href="#top"><img src="img/logo.png" alt=""><span>Pet<span>Riad</span></span></a>
+<div class="links"><a href="#espaces">Découvrir</a><a href="#comment">Adopter</a><a href="#aider">Soutenir un refuge</a><a href="#partenaires">Partenaires</a><a href="#faq">Questions</a><a class="dl" href="mailto:contact@petriad.com?subject=Pr%C3%A9venez-moi%20du%20lancement%20de%20PetRiad">Être prévenu</a></div></div></nav>
+
+<main id="top">
+<header class="hero"><span class="blob b1"></span><span class="blob b2"></span>
+<div class="wrap"><div class="rv">
+<span class="chip"><i></i>Bientôt disponible</span>
+<h1>Des chiens et des chats à adopter partout au Maroc</h1>
+<p class="sub">Adopter, soutenir un refuge, trouver un vétérinaire près de chez vous.</p>
+<div class="stores"><span class="store soonb"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 3.5v17a1 1 0 0 0 1.5.86l14.6-8.5a1 1 0 0 0 0-1.72L5.5 2.64A1 1 0 0 0 4 3.5z"/></svg><span><small>Bientôt sur</small><b>Google Play</b></span></span><span class="store soonb"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.2-2.8.8-3.5.8s-1.8-.8-3-.8C7 7.2 5.5 8.1 4.7 9.6c-1.7 2.9-.4 7.2 1.2 9.6.8 1.2 1.7 2.4 2.9 2.4 1.2-.1 1.6-.8 3-.8s1.8.8 3 .8c1.3 0 2.1-1.2 2.8-2.3.9-1.3 1.3-2.6 1.3-2.7 0 0-2.5-1-2.5-4zM14.1 5.5c.6-.8 1.1-1.8 1-2.9-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.8 1 .1 2.1-.5 2.7-1.3z"/></svg><span><small>Bientôt sur</small><b>l'App Store</b></span></span></div>
+</div>
+<div class="stage" aria-hidden="true">
+<img class="ph ph1" src="img/app-accueil.jpg" alt="">
+<img class="ph ph2" src="img/app-swipe.jpg" alt="">
+<div class="heartpop"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.5 12.57L12 20l-7.5-7.43A5 5 0 1 1 12 6a5 5 0 1 1 7.5 6.57"/></svg></div>
+<div class="stk s1"><span class="ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.5 12.57L12 20l-7.5-7.43A5 5 0 1 1 12 6a5 5 0 1 1 7.5 6.57"/></svg></span><span>Ajouté aux favoris<small>En un swipe</small></span></div>
+<div class="stk s2"><span class="ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v10M7 12h10"/><rect x="3" y="3" width="18" height="18" rx="5"/></svg></span><span>Vétérinaires<small>Près de chez vous</small></span></div>
+<div class="stk s3"><span class="ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20l1.3-3.9A9 8 0 1 1 7.7 19L3 20"/></svg></span><span>Messagerie intégrée<small>Échangez avec l'annonceur</small></span></div>
+</div></div>
+<div class="wave"><svg viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50 C 240 90 480 10 720 40 S 1200 80 1440 30 V80 H0Z" fill="#17181C"/></svg></div>
+</header>
+<div class="marq" aria-hidden="true"><div class="track"><span>Adopter</span><b><svg viewBox="0 0 22 22" aria-hidden="true"><g fill="currentColor"><ellipse cx="11" cy="15" rx="6" ry="5"/><circle cx="3.5" cy="8" r="2.6"/><circle cx="8" cy="3.5" r="2.6"/><circle cx="14" cy="3.5" r="2.6"/><circle cx="18.5" cy="8" r="2.6"/></g></svg></b><span>Faire adopter</span><b><svg viewBox="0 0 22 22" aria-hidden="true"><g fill="currentColor"><ellipse cx="11" cy="15" rx="6" ry="5"/><circle cx="3.5" cy="8" r="2.6"/><circle cx="8" cy="3.5" r="2.6"/><circle cx="14" cy="3.5" r="2.6"/><circle cx="18.5" cy="8" r="2.6"/></g></svg></b><span>Soutenir un refuge</span><b><svg viewBox="0 0 22 22" aria-hidden="true"><g fill="currentColor"><ellipse cx="11" cy="15" rx="6" ry="5"/><circle cx="3.5" cy="8" r="2.6"/><circle cx="8" cy="3.5" r="2.6"/><circle cx="14" cy="3.5" r="2.6"/><circle cx="18.5" cy="8" r="2.6"/></g></svg></b><span>Faire un don</span><b><svg viewBox="0 0 22 22" aria-hidden="true"><g fill="currentColor"><ellipse cx="11" cy="15" rx="6" ry="5"/><circle cx="3.5" cy="8" r="2.6"/><circle cx="8" cy="3.5" r="2.6"/><circle cx="14" cy="3.5" r="2.6"/><circle cx="18.5" cy="8" r="2.6"/></g></svg></b><span>Trouver un vétérinaire</span><b><svg viewBox="0 0 22 22" aria-hidden="true"><g fill="currentColor"><ellipse cx="11" cy="15" rx="6" ry="5"/><circle cx="3.5" cy="8" r="2.6"/><circle cx="8" cy="3.5" r="2.6"/><circle cx="14" cy="3.5" r="2.6"/><circle cx="18.5" cy="8" r="2.6"/></g></svg></b><span>Gratuit</span><b><svg viewBox="0 0 22 22" aria-hidden="true"><g fill="currentColor"><ellipse cx="11" cy="15" rx="6" ry="5"/><circle cx="3.5" cy="8" r="2.6"/><circle cx="8" cy="3.5" r="2.6"/><circle cx="14" cy="3.5" r="2.6"/><circle cx="18.5" cy="8" r="2.6"/></g></svg></b><span>Partout au Maroc</span><b><svg viewBox="0 0 22 22" aria-hidden="true"><g fill="currentColor"><ellipse cx="11" cy="15" rx="6" ry="5"/><circle cx="3.5" cy="8" r="2.6"/><circle cx="8" cy="3.5" r="2.6"/><circle cx="14" cy="3.5" r="2.6"/><circle cx="18.5" cy="8" r="2.6"/></g></svg></b><span>Adopter</span><b><svg viewBox="0 0 22 22" aria-hidden="true"><g fill="currentColor"><ellipse cx="11" cy="15" rx="6" ry="5"/><circle cx="3.5" cy="8" r="2.6"/><circle cx="8" cy="3.5" r="2.6"/><circle cx="14" cy="3.5" r="2.6"/><circle cx="18.5" cy="8" r="2.6"/></g></svg></b><span>Faire adopter</span><b><svg viewBox="0 0 22 22" aria-hidden="true"><g fill="currentColor"><ellipse cx="11" cy="15" rx="6" ry="5"/><circle cx="3.5" cy="8" r="2.6"/><circle cx="8" cy="3.5" r="2.6"/><circle cx="14" cy="3.5" r="2.6"/><circle cx="18.5" cy="8" r="2.6"/></g></svg></b><span>Soutenir un refuge</span><b><svg viewBox="0 0 22 22" aria-hidden="true"><g fill="currentColor"><ellipse cx="11" cy="15" rx="6" ry="5"/><circle cx="3.5" cy="8" r="2.6"/><circle cx="8" cy="3.5" r="2.6"/><circle cx="14" cy="3.5" r="2.6"/><circle cx="18.5" cy="8" r="2.6"/></g></svg></b><span>Faire un don</span><b><svg viewBox="0 0 22 22" aria-hidden="true"><g fill="currentColor"><ellipse cx="11" cy="15" rx="6" ry="5"/><circle cx="3.5" cy="8" r="2.6"/><circle cx="8" cy="3.5" r="2.6"/><circle cx="14" cy="3.5" r="2.6"/><circle cx="18.5" cy="8" r="2.6"/></g></svg></b><span>Trouver un vétérinaire</span><b><svg viewBox="0 0 22 22" aria-hidden="true"><g fill="currentColor"><ellipse cx="11" cy="15" rx="6" ry="5"/><circle cx="3.5" cy="8" r="2.6"/><circle cx="8" cy="3.5" r="2.6"/><circle cx="14" cy="3.5" r="2.6"/><circle cx="18.5" cy="8" r="2.6"/></g></svg></b><span>Gratuit</span><b><svg viewBox="0 0 22 22" aria-hidden="true"><g fill="currentColor"><ellipse cx="11" cy="15" rx="6" ry="5"/><circle cx="3.5" cy="8" r="2.6"/><circle cx="8" cy="3.5" r="2.6"/><circle cx="14" cy="3.5" r="2.6"/><circle cx="18.5" cy="8" r="2.6"/></g></svg></b><span>Partout au Maroc</span><b><svg viewBox="0 0 22 22" aria-hidden="true"><g fill="currentColor"><ellipse cx="11" cy="15" rx="6" ry="5"/><circle cx="3.5" cy="8" r="2.6"/><circle cx="8" cy="3.5" r="2.6"/><circle cx="14" cy="3.5" r="2.6"/><circle cx="18.5" cy="8" r="2.6"/></g></svg></b></div></div>
+
+<section class="sec" id="espaces"><div class="wrap">
+<div class="rv"><span class="kick">L'application</span><h2>Quatre espaces, une seule application</h2><p class="lead">Tout ce qu'il faut pour adopter et prendre soin de son chien ou de son chat.</p></div>
+<div class="bento">
+<div class="t ta rv"><h3>Particuliers</h3><p class="sub2">Adoption</p><p>Publiez une annonce d'adoption ou trouvez un chien ou un chat près de chez vous.</p><span class="lbl">Au lancement</span><img class="shot" src="img/app-favoris.jpg" alt=""></div>
+<div class="t tb rv"><h3>Refuges</h3><p class="sub2">Associations</p><p>Chaque refuge a sa page, ses animaux à adopter et son bouton « Nous aider ».</p><span class="lbl">Au lancement</span><img class="shot" src="img/app-refuges.jpg" alt=""></div>
+<div class="t tc rv" style="grid-column:span 2;grid-row:span 1"><h3>Vétérinaires</h3><p>Des cabinets près de chez vous, joignables par téléphone ou WhatsApp.</p><span class="lbl" style="background:var(--pink);color:#fff">Au lancement</span></div>
+<div class="t td rv"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><h3>Boutique et bien-être</h3><span class="lbl">Bientôt</span></div>
+</div></div></section>
+
+<section class="sec" id="swipe" style="padding-top:0"><div class="wrap demo">
+<div class="rv"><span class="kick">Essayez ici</span><h2>Un swipe, et c'est le coup de cœur</h2>
+<p class="lead">Parcourez les animaux en liste ou en Swipe. Glissez la carte à droite pour la garder en favori, à gauche pour passer.</p>
+<div class="favs"><span class="count" id="count">0</span><span>favoris</span><span class="dots" id="dots"></span></div>
+<p class="note">Animaux de démonstration.</p></div>
+<div class="rv"><div class="deck" id="deck"></div>
+<div class="ctrl"><button id="no" aria-label="Passer"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg></button><button id="yes" aria-label="Ajouter aux favoris"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.5 12.57L12 20l-7.5-7.43A5 5 0 1 1 12 6a5 5 0 1 1 7.5 6.57"/></svg></button></div></div>
+</div></section>
+
+<section class="sec steps-wrap" id="comment"><div class="wrap" style="text-align:center">
+<div class="rv"><span class="kick">Comment ça marche</span><h2>Adopter en trois étapes</h2><p class="lead" style="margin:0 auto">De la découverte à la rencontre, en quelques minutes.</p></div>
+<div class="steps" style="margin-top:110px">
+<svg class="path" viewBox="0 0 800 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C 150 -10 250 90 400 40 S 650 -10 800 40" fill="none" stroke="#F29BB8" stroke-width="4" stroke-dasharray="2 14" stroke-linecap="round"/></svg>
+<div class="step rv"><div class="n"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M21 21l-6-6"/></svg></div><h3>Choisissez</h3><p>Parcourez les chiens et chats des particuliers et des refuges, en liste ou en Swipe.</p></div>
+<div class="step rv"><div class="n"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20l1.3-3.9A9 8 0 1 1 7.7 19L3 20"/></svg></div><h3>Échangez</h3><p>Échangez avec l'annonceur grâce à la messagerie intégrée de l'app.</p></div>
+<div class="step rv"><div class="n"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H3l9-9 9 9h-2"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/><path d="M10 21v-6h4v6"/></svg></div><h3>Accueillez</h3><p>Après l'adoption, trouvez un vétérinaire à proximité dans l'onglet Vétérinaires. Boutique et bien-être arrive bientôt.</p></div>
+</div></div></section>
+
+<section class="sec" id="pour-qui"><div class="wrap" style="text-align:center">
+<div class="rv"><span class="kick">Pour vous</span><h2>Une application, plusieurs usages</h2><p class="lead" style="margin:0 auto">Que vous cherchiez un compagnon, gériez un refuge ou teniez un cabinet.</p></div>
+<div class="tabs" role="tablist" aria-label="Publics">
+<button role="tab" id="tb-par" aria-controls="pn-par" aria-selected="true">Particuliers</button>
+<button role="tab" id="tb-ref" aria-controls="pn-ref" aria-selected="false" tabindex="-1">Refuges</button>
+<button role="tab" id="tb-vet" aria-controls="pn-vet" aria-selected="false" tabindex="-1">Vétérinaires</button></div>
+<div class="panel" id="pn-par" role="tabpanel" aria-labelledby="tb-par"><div><h3>Adopter ou faire adopter</h3>
+<ul><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Des chiens et chats à adopter près de chez vous, avec photos</li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Votre annonce d'adoption publiée en quelques minutes</li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Une messagerie intégrée pour échanger directement</li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Vos annonces préférées gardées en favoris</li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Gratuit</li></ul>
+<a class="btn" href="mailto:contact@petriad.com?subject=Pr%C3%A9venez-moi%20du%20lancement%20de%20PetRiad">Être prévenu du lancement <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+<div class="pstage" aria-hidden="true"><img src="img/app-swipe.jpg" alt=""></div></div>
+<div class="panel" id="pn-ref" role="tabpanel" aria-labelledby="tb-ref" hidden><div><h3>Plus de visibilité pour vos animaux</h3>
+<ul><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Une page pour votre refuge, gratuite</li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Vos animaux publiés en quelques minutes</li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Les adoptants vous écrivent via la messagerie de l'app</li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Un bouton « Nous aider » pour recevoir des dons</li></ul>
+<a class="btn" href="mailto:contact@petriad.com?subject=Refuge%20partenaire%20fondateur">Devenir refuge partenaire <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+<div class="pstage" aria-hidden="true"><img src="img/app-refuge.jpg" alt=""></div></div>
+<div class="panel" id="pn-vet" role="tabpanel" aria-labelledby="tb-vet" hidden><div><h3>Faites connaître votre cabinet</h3>
+<ul><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Une fiche gratuite pour votre cabinet sur PetRiad</li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Boutons Appeler et WhatsApp</li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Badge « Vétérinaire vérifié »</li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Visible par les propriétaires de chiens et de chats près de chez vous</li></ul>
+<a class="btn" href="mailto:partenaires@petriad.com?subject=Cabinet%20v%C3%A9t%C3%A9rinaire%20partenaire">Inscrire mon cabinet <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+<div class="pstage" aria-hidden="true"><div class="fake"><div class="tt">Vétérinaires</div>
+<div class="vet"><b>Cabinet vétérinaire <span class="ok">Vérifié</span></b><small>1,2 km · Vaccins, chirurgie</small><div class="r"><span style="border:1.5px solid #E0457B;color:#E0457B">Appeler</span><span style="background:#128C4A;color:#fff">WhatsApp</span></div></div>
+<div class="vet"><b>Clinique vétérinaire <span class="ok" style="background:#FCE8EF;color:#E0457B">24h/24</span></b><small>2,8 km · Urgences</small><div class="r"><span style="border:1.5px solid #E0457B;color:#E0457B">Appeler</span><span style="background:#128C4A;color:#fff">WhatsApp</span></div></div>
+<div class="vet"><b>Cabinet vétérinaire <span class="ok">Vérifié</span></b><small>4 km · Chiens, chats</small><div class="r"><span style="border:1.5px solid #E0457B;color:#E0457B">Appeler</span><span style="background:#128C4A;color:#fff">WhatsApp</span></div></div>
+<div class="tabbar"><span>Accueil</span><span>Adopter</span><span>Publier</span><span class="on">Vétos</span><span>Favoris</span><span>Refuges</span></div></div></div></div>
+</div></section>
+
+<section class="sec steps-wrap" id="aider"><div class="wrap" style="text-align:center">
+<div class="rv"><span class="kick">Nous aider</span><h2>Soutenir un refuge sans adopter</h2><p class="lead" style="margin:0 auto">Chaque page refuge comporte un bouton « Nous aider » pour le soutenir directement.</p></div>
+<div class="help">
+<div class="step rv"><div class="n"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.5 12.57L12 20l-7.5-7.43A5 5 0 1 1 12 6a5 5 0 1 1 7.5 6.57"/></svg></div><h3>Faire un don</h3><p>Le don est versé directement au refuge. PetRiad ne prélève aucune commission.</p><span class="lbl">Dès le lancement</span></div>
+<div class="step dim rv"><div class="n"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="7" r="4"/><path d="M3 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><path d="M19 8v6M16 11h6"/></svg></div><h3>Devenez bénévole</h3><p>Et aidez les refuges.</p><span class="lbl later">Bientôt</span></div>
+<div class="step dim rv"><div class="n"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H3l9-9 9 9h-2"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/><path d="M12 17l-2.5-2.4a1.6 1.6 0 0 1 2.5-2 1.6 1.6 0 0 1 2.5 2z"/></svg></div><h3>Devenez famille d'accueil</h3><p>Et aidez les refuges.</p><span class="lbl later">Bientôt</span></div>
+</div></div></section>
+
+<div class="wrap" id="partenaires" style="margin-top:110px"><section class="cta2 rv"><span class="ring r1"></span><span class="ring r2"></span>
+<span class="kick">Espace partenaires</span><h2>Vous êtes un refuge ou un vétérinaire ?</h2>
+<p>Les refuges et vétérinaires inscrits avant le lancement sont visibles dès le premier jour. L'inscription est gratuite.</p>
+<div class="duo">
+<div class="pbox"><div class="ico2"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H3l9-9 9 9h-2"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/><path d="M10 21v-6h4v6"/></svg></div><h3>Refuges</h3><p>Créez votre page, publiez vos animaux et affichez vos besoins en dons.</p><a class="pill" href="mailto:contact@petriad.com?subject=Refuge%20partenaire%20fondateur">Inscrire mon refuge <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><small>contact@petriad.com</small></div>
+<div class="pbox"><div class="ico2"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v10M7 12h10"/><rect x="3" y="3" width="18" height="18" rx="5"/></svg></div><h3>Vétérinaires</h3><p>Une fiche pour votre cabinet, avec le badge « Vétérinaire vérifié ».</p><a class="pill" href="mailto:partenaires@petriad.com?subject=Cabinet%20v%C3%A9t%C3%A9rinaire%20partenaire">Inscrire mon cabinet <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><small>partenaires@petriad.com</small></div>
+<img src="img/app-refuge.jpg" alt="" aria-hidden="true">
+</div>
+<div class="shop"><div><b>Boutique et bien-être</b><span>Bientôt dans PetRiad</span></div><a href="mailto:partenaires@petriad.com?subject=Boutique%20partenaire">Être prévenu <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+</section></div>
+
+<section class="sec" id="faq"><div class="wrap" style="text-align:center">
+<div class="rv"><span class="kick">Questions</span><h2>Questions fréquentes</h2><p class="lead" style="margin:0 auto">Une autre question ? Écrivez-nous à support@petriad.com.</p></div>
+<div class="faq rv">
+<details><summary>Quand PetRiad sera-t-elle disponible ?</summary><p>Très bientôt, sur Google Play et l'App Store. Les refuges et vétérinaires partenaires peuvent l'essayer dès maintenant en avant-première.</p></details>
+<details><summary>PetRiad est-elle gratuite ?</summary><p>Oui, pour tous les particuliers. La publication est aussi gratuite pour les particuliers et les refuges, et l'inscription est gratuite pour les vétérinaires.</p></details>
+<details><summary>Je suis un particulier, puis-je proposer un animal à l'adoption ?</summary><p>Oui. Dans l'onglet Particuliers, vous créez une annonce en quelques minutes et les adoptants intéressés vous écrivent via la messagerie de l'app.</p></details>
+<details><summary>Où trouver un vétérinaire ?</summary><p>Dans l'onglet Vétérinaires : des cabinets dans plusieurs villes du Maroc, avec leurs coordonnées, et de nouveaux cabinets s'ajoutent régulièrement.</p></details>
+<details><summary>Comment faire un don à un refuge ?</summary><p>Sur la page du refuge, touchez « Nous aider », puis « Faire un don ». Le don va directement au refuge : PetRiad ne touche pas l'argent et ne prend aucune commission.</p></details>
+<details><summary>Comment supprimer mon compte ?</summary><p>À tout moment, en suivant les étapes de notre <a href="confidentialite.html#suppression">politique de confidentialité</a>.</p></details>
+</div></div></section>
+
+<section class="final"><span class="blob b1"></span><span class="blob b2"></span><div class="wrap rv">
+<div class="bell"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 5a2 2 0 1 1 4 0 7 7 0 0 1 4 6v3a4 4 0 0 0 2 3H4a4 4 0 0 0 2-3v-3a7 7 0 0 1 4-6"/><path d="M9 17v1a3 3 0 0 0 6 0v-1"/></svg></div><h2>Bientôt disponible</h2>
+<p class="lead">Laissez-nous votre adresse, nous vous prévenons dès que l'application est disponible.</p>
+<a class="pill" href="mailto:contact@petriad.com?subject=Pr%C3%A9venez-moi%20du%20lancement%20de%20PetRiad">Être prévenu du lancement <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></section>
+</main>
+
+<footer><div class="wrap"><div class="fgrid">
+<div><a class="brand" href="#top"><img src="img/logo.png" alt=""><span>Pet<span>Riad</span></span></a><p style="margin:0 0 14px;max-width:300px">Adopter, soutenir un refuge, trouver un vétérinaire près de chez vous.</p>
+<span class="mini"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 3.5v17a1 1 0 0 0 1.5.86l14.6-8.5a1 1 0 0 0 0-1.72L5.5 2.64A1 1 0 0 0 4 3.5z"/></svg> Bientôt sur Google Play</span><span class="mini"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.2-2.8.8-3.5.8s-1.8-.8-3-.8C7 7.2 5.5 8.1 4.7 9.6c-1.7 2.9-.4 7.2 1.2 9.6.8 1.2 1.7 2.4 2.9 2.4 1.2-.1 1.6-.8 3-.8s1.8.8 3 .8c1.3 0 2.1-1.2 2.8-2.3.9-1.3 1.3-2.6 1.3-2.7 0 0-2.5-1-2.5-4zM14.1 5.5c.6-.8 1.1-1.8 1-2.9-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.8 1 .1 2.1-.5 2.7-1.3z"/></svg> Bientôt sur l'App Store</span></div>
+<div><h4>Application</h4><a href="#espaces">Découvrir</a><a href="#comment">Adopter</a><a href="#aider">Soutenir un refuge</a><a href="#partenaires">Espace partenaires</a></div>
+<div><h4>Légal</h4><a href="cgu.html">Conditions d'utilisation</a><a href="confidentialite.html">Confidentialité</a><a href="confidentialite.html#mentions">Mentions légales</a><a href="confidentialite.html#suppression">Supprimer mon compte</a></div>
+<div><h4>Contact</h4><a class="mail" href="mailto:contact@petriad.com"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>contact@petriad.com</a><a class="mail" href="mailto:partenaires@petriad.com"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>partenaires@petriad.com</a><a class="mail" href="mailto:support@petriad.com"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>support@petriad.com</a>
+<p style="margin:10px 0 0;font-size:14px">Données personnelles traitées conformément à la loi n° 09-08.</p></div>
+</div>
+<div class="giant" aria-hidden="true">PetRiad</div>
+<div class="fbot"><span>© 2026 PetRiad · Fait au Maroc par A&amp;M</span><span>L'adoption est gratuite : la vente d'animaux est interdite sur PetRiad.</span></div></div></footer>
+
+<script>{
+const tabs=[...document.querySelectorAll('[role=tab]')];
+const sel=t=>{tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on})};
+tabs.forEach((t,i)=>{t.addEventListener('click',()=>sel(t));t.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];sel(n);n.focus()}})});
+}
+{
+const pets=[{n:'Lila',a:'1 an',c:'Agadir',img:'img/demo-lila.jpg',t:['Vaccinée','Stérilisée']},{n:'Nala',a:'',c:'Rabat',img:'img/demo-nala.jpg',t:['Vaccinée']},{n:'Pacha',a:'',c:'Fès',img:'img/demo-pacha.jpg',t:['Chat']}];
+const deck=document.getElementById('deck'),dots=document.getElementById('dots'),count=document.getElementById('count');
+let favs=0;
+const pin='<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="11" r="3"/><path d="M17.7 16.7L13.4 21a2 2 0 0 1-2.8 0l-4.3-4.3a8 8 0 1 1 11.3 0z"/></svg>';
+function make(p){const d=document.createElement('div');d.className='cardp';
+d.innerHTML='<img src="'+p.img+'" alt="'+p.n+'"><span class="stamp yes">Favori</span><span class="stamp no">Passer</span><div class="meta"><h3>'+p.n+(p.a?', <span style="font-weight:500">'+p.a+'</span>':'')+'</h3><div>'+pin+p.c+'</div>'+p.t.map(x=>'<span class="tag">'+x+'</span>').join('')+'</div>';
+d.dataset.n=p.n;d.dataset.img=p.img;return d}
+pets.slice().reverse().forEach(p=>deck.appendChild(make(p)));
+function layout(){const cs=[...deck.children];cs.forEach((c,i)=>{const k=cs.length-1-i;c.style.zIndex=i;c.style.transform='translateY('+(k*14)+'px) scale('+(1-k*.05)+') rotate('+(k?(k%2?3:-3):0)+'deg)';c.style.opacity=k>2?0:1})}
+layout();
+function topCard(){return deck.lastElementChild}
+function fling(dir){const c=topCard();if(!c||c.dataset.busy)return;c.dataset.busy=1;
+c.querySelector(dir>0?'.yes':'.no').style.opacity=1;
+c.style.transform='translateX('+(dir*600)+'px) rotate('+(dir*30)+'deg)';c.style.opacity=0;
+if(dir>0){favs++;count.textContent=favs;const im=document.createElement('img');im.src=c.dataset.img;im.alt=c.dataset.n;dots.appendChild(im);if(dots.children.length>5)dots.firstChild.remove()}
+setTimeout(()=>{c.style.transition='none';deck.prepend(c);c.querySelectorAll('.stamp').forEach(s=>s.style.opacity=0);delete c.dataset.busy;layout();c.offsetHeight;c.style.transition=''},450)}
+document.getElementById('yes').onclick=()=>fling(1);document.getElementById('no').onclick=()=>fling(-1);
+let sx=null,cur=null;
+deck.addEventListener('pointerdown',e=>{cur=topCard();if(!cur||cur.dataset.busy)return;sx=e.clientX;cur.style.transition='none';cur.setPointerCapture(e.pointerId)});
+deck.addEventListener('pointermove',e=>{if(sx===null||!cur)return;const dx=e.clientX-sx;cur.style.transform='translateX('+dx+'px) rotate('+(dx/14)+'deg)';cur.querySelector('.yes').style.opacity=Math.max(0,dx/120);cur.querySelector('.no').style.opacity=Math.max(0,-dx/120)});
+function end(e){if(sx===null||!cur)return;const dx=e.clientX-sx;sx=null;cur.style.transition='';if(Math.abs(dx)>100)fling(dx>0?1:-1);else{cur.querySelectorAll('.stamp').forEach(s=>s.style.opacity=0);layout()}cur=null}
+deck.addEventListener('pointerup',end);deck.addEventListener('pointercancel',end);
+deck.tabIndex=0;deck.setAttribute('aria-label','Cartes d animaux : flèche droite pour favori, flèche gauche pour passer');
+deck.addEventListener('keydown',e=>{if(e.key==='ArrowRight')fling(1);if(e.key==='ArrowLeft')fling(-1)});
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%3)*90+'ms';io.observe(el)});
+}</script>
+</body></html>
