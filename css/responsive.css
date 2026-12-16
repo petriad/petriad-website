@@ -1,0 +1,122 @@
+/* Phones and tablets. Loaded after each page's own styles, so these rules win. */
+html{overflow-x:clip}
+.menu{display:none;width:46px;height:46px;border:0;border-radius:14px;background:#fff;color:var(--ink);place-items:center;cursor:pointer;box-shadow:0 4px 0 var(--pinks)}
+.menu svg{width:24px;height:24px}
+.menu:focus-visible,.links a:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+
+/* Tablets */
+@media (max-width:980px){
+  nav .wrap{height:66px}
+  .menu{display:grid}
+  .links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:10px 20px 20px;background:var(--pinkl);border-bottom:1px solid var(--pinks);box-shadow:0 18px 30px -20px rgba(155,37,82,.5)}
+  .links.open{display:flex}
+  .links a:not(.dl){display:block;padding:14px 4px;border-bottom:1px solid var(--line);font-size:17px}
+  .links a:not(.dl):after{display:none}
+  .links .dl{margin-top:14px;text-align:center;padding:14px}
+  .hero .wrap{grid-template-columns:minmax(0,1fr);min-height:0;padding-top:48px;padding-bottom:110px;text-align:center}
+  .hero p.sub{margin-left:auto;margin-right:auto}
+  .stores{justify-content:center}
+  .stage{height:560px;max-width:560px;width:100%;margin:0 auto}
+  section.sec{padding:84px 0}
+  .demo{grid-template-columns:minmax(0,1fr);text-align:center;gap:40px}
+  .demo .lead{margin:0 auto}.favs{justify-content:center}
+  .bento{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ta,.tb{grid-column:span 2}
+  .tc,.td{grid-column:span 1}
+  .panel{grid-template-columns:minmax(0,1fr);gap:28px}
+  .pstage{order:-1}
+  .help{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+  .help .step{padding:34px 16px 24px}
+  .duo{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .duo img{display:none}
+  .pbox .pill{white-space:nowrap;padding:14px 20px;font-size:15px}
+  .cta2{padding:52px 36px;border-radius:36px}
+  .fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .final{padding:96px 0}
+}
+
+/* Phones */
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{padding:0 18px}
+  .brand{font-size:23px}.brand img{width:38px;height:38px}
+  .chip{font-size:13px;margin-bottom:16px}
+  h1{font-size:clamp(32px,9vw,40px)}
+  h2{font-size:clamp(28px,8vw,34px)}
+  .lead{font-size:17px}
+  .hero p.sub{font-size:17px;margin:16px auto 24px}
+  .stores{gap:10px}
+  .store{padding:9px 16px 9px 14px}.store b{font-size:16px}.store .i{width:24px;height:24px}
+  .hero .wrap{padding-top:34px;padding-bottom:96px}
+  .stage{height:420px;max-width:360px}
+  .ph{width:min(50vw,190px);border-radius:24px}
+  .ph1{left:0;top:56px}
+  .ph2{right:0;top:0}
+  .stk{font-size:12px;padding:7px 10px;gap:8px;border-radius:14px}
+  .stk .ico{width:28px;height:28px;border-radius:9px}
+  .stk small{font-size:11px}
+  .s1{left:0;top:auto;bottom:66px}
+  .s2{display:none}
+  .s3{left:auto;right:0;bottom:6px}
+  .heartpop{width:50px;height:50px;right:44%;top:36px}.heartpop .i{width:24px;height:24px}
+  .wave svg{height:50px}
+  .marq{padding:12px 0}.track{font-size:18px;gap:20px}
+  section.sec{padding:64px 0}
+  .kick{font-size:13px}
+  .deck{width:min(300px,100%);height:410px}
+  .cardp img{height:300px}
+  .ctrl button{width:58px;height:58px}
+  .favs .count{font-size:36px}
+  .bento{grid-template-columns:minmax(0,1fr);grid-auto-rows:auto;gap:16px;margin-top:34px}
+  .ta,.tb,.tc,.td{grid-column:auto;grid-row:auto}
+  .t{padding:24px 22px;border-radius:26px}
+  .t h3{font-size:25px}
+  .ta,.tb{padding-bottom:0}
+  .ta p,.tb p{max-width:none}
+  .ta .shot,.tb .shot{position:relative;display:block;width:210px;left:auto;right:auto;top:auto;bottom:auto;margin:24px auto -150px;transform:rotate(-3deg)}
+  .t:hover .shot{transform:rotate(-3deg) translateY(-10px)}
+  .tc{min-height:0}
+  .td{min-height:200px}
+  .steps{margin-top:96px !important;gap:76px}
+  .step{padding:30px 20px 24px}
+  .step .n{width:72px;height:72px;margin-top:-66px;border-radius:22px}.step .n .i{width:32px;height:32px}
+  .step h3{font-size:23px}
+  .tabs{display:flex;width:100%;margin:28px 0 34px}
+  .tabs button{flex:1;padding:11px 6px;font-size:14px}
+  .panel h3{font-size:26px;margin-bottom:14px}
+  .panel li{font-size:16px}
+  .btn,.pill{width:100%;justify-content:center;padding:15px 20px}
+  .pstage:before{width:260px;height:260px}
+  .pstage:after{width:80px;height:80px}
+  .pstage img,.pstage .fake{width:210px}
+  .help{grid-template-columns:minmax(0,1fr);gap:80px;margin-top:96px}
+  #partenaires{margin-top:64px !important;padding:0 12px}
+  .cta2{padding:40px 20px;border-radius:30px}
+  .cta2>p{font-size:17px}
+  .duo{grid-template-columns:minmax(0,1fr);gap:16px}
+  .pbox{padding:24px 20px}.pbox h3{font-size:23px}
+  .shop{padding:18px;justify-content:flex-start}.shop span{display:block;margin:4px 0 0}
+  .faq{margin-top:32px}
+  details{padding:0 18px;border-radius:18px}
+  summary{font-size:16px;padding:18px 40px 18px 0}
+  summary:after{width:30px;height:30px;margin-top:-15px;font-size:22px}
+  .final{padding:76px 0}
+  .final .bell{width:70px;height:70px}.final .bell .i{width:34px;height:34px}
+  footer{padding-top:56px}
+  .fgrid{grid-template-columns:minmax(0,1fr);gap:30px}
+  .giant{margin-top:36px;-webkit-text-stroke-width:1.5px}
+  .fbot{flex-direction:column}
+  /* legal pages */
+  .lhero{padding:44px 0 84px}
+  .lnav{gap:8px}.lnav a{font-size:14px;padding:8px 13px}
+  .doc{padding:0 12px 64px}
+  .box{padding:30px 20px;border-radius:24px}
+  .box h3{font-size:19px}
+}
+
+/* Very small phones */
+@media (max-width:360px){
+  .stage{height:380px}
+  .tabs button{font-size:13px}
+  .store{flex:1;justify-content:center}
+}
