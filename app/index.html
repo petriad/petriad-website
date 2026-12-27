@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<!--
+  STORE SWITCHES: one per store, on the <html> tag just below.
+  Set to "on" once the app is public in that store: its phones are then sent
+  straight to the store, and its button works, with or without JavaScript.
+  Any other value means "off": the page says "Bientôt disponible".
+-->
+<html lang="fr"
+  data-android="off"
+  data-ios="off">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Installer PetRiad</title>
+<script>
+{
+  const stores = {
+    android: 'https://play.google.com/store/apps/details?id=ma.petriad.app',
+    ios: 'https://apps.apple.com/app/id6849902500',
+  };
+  const ua = navigator.userAgent;
+  // iPads introduce themselves as Macs; no Mac has a touch screen.
+  const ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  const phone = ios ? 'ios' : /Android/.test(ua) ? 'android' : null;
+  const root = document.documentElement;
+  if (phone) {
+    root.classList.add('on-' + phone);
+    if (root.dataset[phone] === 'on') location.replace(stores[phone]);
+  }
+}
+</script>
+<meta name="description" content="Trouvez un chien ou un chat à adopter près de chez vous, partout au Maroc. L'adoption est gratuite.">
+<link rel="canonical" href="https://petriad.com/app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PetRiad">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://petriad.com/app/">
+<meta property="og:title" content="PetRiad, l'app pour adopter un chien ou un chat au Maroc">
+<meta property="og:description" content="Trouvez un chien ou un chat à adopter près de chez vous, partout au Maroc. L'adoption est gratuite.">
+<meta property="og:image" content="https://petriad.com/img/app-apercu.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="L'application PetRiad sur deux téléphones">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/favicon.png"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#E0457B;--pinkd:#9B2552;--pinks:#F29BB8;--pinkl:#FCE8EF;--ink:#2E3138;--grey:#6B717B;--line:#F2D3DE;color-scheme:light}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.6 Nunito,"Segoe UI",system-ui,sans-serif;color:var(--ink);background:#fff;overflow-x:clip}
+h1,h2,h3,.brand{font-family:Fredoka,"Segoe UI",system-ui,sans-serif;font-weight:600;line-height:1.08;margin:0}
+a{color:inherit}.i{width:1.2em;height:1.2em;flex:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:20;background:var(--pinkl) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='170' height='90' viewBox='0 0 170 90'><g fill='%23E0457B' fill-opacity='.12'><g transform='translate(18 14) rotate(-20)'><ellipse cx='10' cy='16' rx='7' ry='6'/><circle cx='2' cy='6' r='3'/><circle cx='8' cy='1' r='3'/><circle cx='14' cy='1' r='3'/><circle cx='19' cy='6' r='3'/></g><g transform='translate(110 48) rotate(18) scale(.8)'><ellipse cx='10' cy='16' rx='7' ry='6'/><circle cx='2' cy='6' r='3'/><circle cx='8' cy='1' r='3'/><circle cx='14' cy='1' r='3'/><circle cx='19' cy='6' r='3'/></g></g></svg>") repeat;border-bottom:1px solid var(--pinks)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-size:28px;color:var(--pink);text-decoration:none}.brand img{width:46px;height:46px;transition:transform .4s}.brand:hover img{transform:rotate(-12deg) scale(1.08)}
+.brand span span{color:var(--ink)}
+.links{display:flex;align-items:center;gap:26px;font-weight:700;font-size:15px}.links a{text-decoration:none;position:relative}
+.links a:not(.dl):after{content:"";position:absolute;left:0;right:100%;bottom:-4px;height:3px;border-radius:3px;background:var(--pink);transition:right .25s}.links a:hover:after{right:0}
+.dl{background:var(--pink);color:#fff;padding:10px 18px;border-radius:999px;box-shadow:0 6px 0 var(--pinkd);transition:transform .15s,box-shadow .15s}.dl:hover{transform:translateY(2px);box-shadow:0 4px 0 var(--pinkd)}
+.blob{position:absolute;border-radius:50%;background:#E66390}.b1{width:620px;height:620px;right:-160px;top:-220px}.b2{width:260px;height:260px;left:-90px;bottom:-60px;background:#D73A70}
+.store{display:inline-flex;align-items:center;gap:12px;background:#17181C;color:#fff;text-decoration:none;padding:11px 22px 11px 18px;border-radius:14px;transition:transform .2s}
+.store:hover{transform:translateY(-3px) rotate(-1deg)}.store .i{width:28px;height:28px}.store small{display:block;font-size:11px;opacity:.75;line-height:1.2}.store b{font-size:18px;line-height:1.2}
+footer{position:relative;background:#17181C;color:#B9BDC6;padding:80px 0 0;overflow:hidden}
+.fgrid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.3fr;gap:40px;position:relative;z-index:2}
+footer .brand{margin-bottom:14px}footer .brand span span{color:#fff}
+footer h4{color:#fff;font-family:Fredoka,sans-serif;font-weight:500;font-size:18px;margin:6px 0 16px}
+footer a{display:block;text-decoration:none;margin-bottom:10px;transition:color .2s,transform .2s}footer a:hover{color:var(--pinks);transform:translateX(4px)}
+.mail{display:flex !important;align-items:center;gap:8px}.mail .i{color:var(--pink)}
+.giant{font-family:Fredoka,sans-serif;font-weight:700;font-size:clamp(90px,21vw,300px);line-height:.8;text-align:center;color:transparent;-webkit-text-stroke:2px #2D2F36;margin-top:50px;letter-spacing:-.02em;user-select:none}
+.fbot{position:relative;z-index:2;border-top:1px solid #2D2F36;padding:20px 0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:14px;color:#8A8F98}
+.store.soonb{cursor:default}.store.soonb:hover{transform:none}
+footer .social{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 4px}
+footer .social a{display:inline-flex;align-items:center;gap:8px;border:1px solid #3B3F47;border-radius:12px;padding:10px 14px;margin:0;color:#fff;font-size:15px;font-weight:700}
+footer .social a:hover{background:var(--pink);border-color:var(--pink);color:#fff;transform:translateY(-2px)}
+.get{position:relative;overflow:hidden;background:var(--pink);color:#fff;text-align:center;padding:88px 0 104px}
+.get:before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='170' height='90' viewBox='0 0 170 90'><g fill='%23FFFFFF' fill-opacity='.10'><g transform='translate(18 14) rotate(-20)'><ellipse cx='10' cy='16' rx='7' ry='6'/><circle cx='2' cy='6' r='3'/><circle cx='8' cy='1' r='3'/><circle cx='14' cy='1' r='3'/><circle cx='19' cy='6' r='3'/></g><g transform='translate(110 48) rotate(18) scale(.8)'><ellipse cx='10' cy='16' rx='7' ry='6'/><circle cx='2' cy='6' r='3'/><circle cx='8' cy='1' r='3'/><circle cx='14' cy='1' r='3'/><circle cx='19' cy='6' r='3'/></g></g></svg>") repeat;animation:drift 40s linear infinite}
+.get .wrap{position:relative}
+.get .logo{width:104px;height:104px;border-radius:28px;background:#fff;padding:12px;transform:rotate(-6deg);box-shadow:0 18px 34px -14px rgba(60,10,30,.55)}
+.get h1{font-size:clamp(36px,5vw,58px);margin:26px auto 0;max-width:760px}
+.get p{font-size:20px;margin:18px auto 34px;max-width:540px}
+.get .stores{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+.get .store{text-align:left}.get a.store:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.get .store.soonb{background:rgba(255,255,255,.16);box-shadow:inset 0 0 0 2px rgba(255,255,255,.55)}.get .store.soonb small{opacity:1}
+/* Each store shows its link when switched on, "Bientôt disponible" otherwise. */
+html[data-android="on"] .android .soonb,html:not([data-android="on"]) .android a,
+html[data-ios="on"] .ios .soonb,html:not([data-ios="on"]) .ios a{display:none}
+/* A phone only sees its own store. */
+.on-android .stores .ios,.on-ios .stores .android{display:none}
+</style>
+<link rel="stylesheet" href="/css/responsive.css"></head><body>
+<nav aria-label="Navigation principale"><div class="wrap"><a class="brand" href="/"><img src="/img/logo.png" alt=""><span>Pet<span>Riad</span></span></a>
+<button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="links"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button><div class="links" id="links"><a href="/#espaces">Découvrir</a><a href="/#comment">Adopter</a><a href="/#aider">Soutenir un refuge</a><a href="/#partenaires">Partenaires</a><a href="/#faq">Questions</a><a class="dl" href="mailto:contact@petriad.com?subject=Pr%C3%A9venez-moi%20du%20lancement%20de%20PetRiad">Être prévenu</a></div></div></nav>
+<main><section class="get"><span class="blob b1"></span><span class="blob b2"></span><div class="wrap">
+<img class="logo" src="/img/logo.png" alt="">
+<h1>Installez l'app PetRiad</h1>
+<p>Trouvez un chien ou un chat à adopter près de chez vous, partout au Maroc. L'adoption est gratuite.</p>
+<div class="stores">
+<div class="android">
+<a class="store" href="https://play.google.com/store/apps/details?id=ma.petriad.app"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 3.5v17a1 1 0 0 0 1.5.86l14.6-8.5a1 1 0 0 0 0-1.72L5.5 2.64A1 1 0 0 0 4 3.5z"/></svg><span><small>Télécharger sur</small><b>Google Play</b></span></a>
+<span class="store soonb"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 3.5v17a1 1 0 0 0 1.5.86l14.6-8.5a1 1 0 0 0 0-1.72L5.5 2.64A1 1 0 0 0 4 3.5z"/></svg><span><small>Bientôt disponible sur</small><b>Google Play</b></span></span>
+</div>
+<div class="ios">
+<a class="store" href="https://apps.apple.com/app/id6849902500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.2-2.8.8-3.5.8s-1.8-.8-3-.8C7 7.2 5.5 8.1 4.7 9.6c-1.7 2.9-.4 7.2 1.2 9.6.8 1.2 1.7 2.4 2.9 2.4 1.2-.1 1.6-.8 3-.8s1.8.8 3 .8c1.3 0 2.1-1.2 2.8-2.3.9-1.3 1.3-2.6 1.3-2.7 0 0-2.5-1-2.5-4zM14.1 5.5c.6-.8 1.1-1.8 1-2.9-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.8 1 .1 2.1-.5 2.7-1.3z"/></svg><span><small>Télécharger sur</small><b>l'App Store</b></span></a>
+<span class="store soonb"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.2-2.8.8-3.5.8s-1.8-.8-3-.8C7 7.2 5.5 8.1 4.7 9.6c-1.7 2.9-.4 7.2 1.2 9.6.8 1.2 1.7 2.4 2.9 2.4 1.2-.1 1.6-.8 3-.8s1.8.8 3 .8c1.3 0 2.1-1.2 2.8-2.3.9-1.3 1.3-2.6 1.3-2.7 0 0-2.5-1-2.5-4zM14.1 5.5c.6-.8 1.1-1.8 1-2.9-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.8 1 .1 2.1-.5 2.7-1.3z"/></svg><span><small>Bientôt disponible sur</small><b>l'App Store</b></span></span>
+</div>
+</div></div></section></main>
+<footer><div class="wrap"><div class="fgrid">
+<div><a class="brand" href="/"><img src="/img/logo.png" alt=""><span>Pet<span>Riad</span></span></a><p style="margin:0 0 14px;max-width:300px">Adopter, soutenir un refuge, trouver un vétérinaire près de chez vous.</p></div>
+<div><h4>Application</h4><a href="/#espaces">Découvrir</a><a href="/#comment">Adopter</a><a href="/#aider">Soutenir un refuge</a><a href="/#partenaires">Espace partenaires</a></div>
+<div><h4>Légal</h4><a href="/cgu.html">Conditions d'utilisation</a><a href="/confidentialite.html">Confidentialité</a><a href="/confidentialite.html#mentions">Mentions légales</a><a href="/confidentialite.html#suppression">Supprimer mon compte</a></div>
+<div><h4>Contact</h4><a class="mail" href="mailto:contact@petriad.com"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>contact@petriad.com</a><a class="mail" href="mailto:partenaires@petriad.com"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>partenaires@petriad.com</a><a class="mail" href="mailto:support@petriad.com"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>support@petriad.com</a>
+<div class="social"><a href="https://www.instagram.com/petriad.ma/" target="_blank" rel="noopener" aria-label="PetRiad sur Instagram"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.2 6.8h.01"/></svg>Instagram</a><a href="https://www.facebook.com/profile.php?id=61598001200079" target="_blank" rel="noopener" aria-label="PetRiad sur Facebook"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>Facebook</a></div>
+<p style="margin:10px 0 0;font-size:14px">Données personnelles traitées conformément à la loi n° 09-08.</p></div>
+</div>
+<div class="giant" aria-hidden="true">PetRiad</div>
+<div class="fbot"><span>© 2026 PetRiad · Fait au Maroc par A&amp;M</span><span>L'adoption est gratuite : la vente d'animaux est interdite sur PetRiad.</span></div></div></footer>
+<script src="/js/menu.js"></script>
+</body></html>
