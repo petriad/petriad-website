@@ -28,6 +28,15 @@ Les textes juridiques sont ceux de l'app (`src/legal/legal.ts`, version `2026-12
 
 La ligne « Texte en cours de relecture juridique. » reste affichée tant que l'avocat n'a pas relu les textes, comme dans l'app. Quand un texte change, il faut le changer aussi dans l'app et monter la version (`TERMS_VERSION`).
 
+## Lien d'installation : `https://petriad.com/app`
+
+`app/index.html` envoie les téléphones vers leur magasin. Il y a un interrupteur par magasin, en haut du fichier, sur la balise `<html>` : `data-android` et `data-ios`.
+
+- `"off"` (valeur actuelle) : la page affiche « Bientôt disponible », sans redirection.
+- `"on"` : à mettre seulement quand l'app est publique dans ce magasin.
+
+L'accueil et les pieds de page des autres pages affichent aussi « Bientôt sur Google Play / l'App Store » : à changer en même temps.
+
 ## Voir le site en local
 
 ```powershell
